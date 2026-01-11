@@ -1,0 +1,297 @@
+:root {
+  transition: background-color 0.3s ease, color 0.3s ease;
+
+  /* Antique Gold Color System */
+  --color-gold-50: #FBF8F1;
+  --color-gold-100: #F5EFE0;
+  --color-gold-200: #EDE4CE;
+  --color-gold-300: #D9C89E;
+  --color-gold-400: #C4B084;
+  --color-gold-500: #B39B6A;
+  --color-gold-600: #9A8358;
+  --color-gold-700: #7A5640;
+  --color-gold-800: #3D2E22;
+  --color-gold-900: #2D2318;
+  --color-gold-950: #1A1410;
+
+  /* Navigation specific */
+  --color-gold-nav-50: #FFFBF0;
+  --color-gold-nav-950: #0F0B08;
+
+  /* Loader specific */
+  --color-gold-loader-100: #F5EFE0;
+  --color-gold-loader-800: #3D2E22;
+
+  /* Brown text colors */
+  --color-brown-900: #3D2817;
+  --color-brown-800: #5C3D2E;
+  --color-brown-700: #7A5640;
+
+  /* Gold text colors for dark theme */
+  --color-gold-text-light: #F5E6D3;
+  --color-gold-text-medium: #D4C5A9;
+
+  /* Antique gold accent colors */
+  --color-antique-gold: #C9B037;
+  --color-antique-gold-dark: #8B7355;
+  --color-antique-gold-light: #D4C05E;
+  --color-antique-gold-bright: #E5C955;
+
+  /* Utility colors */
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-warm-white: #FFFBF0;
+  --color-warm-black: #1A1410;
+
+  --dark: var(--color-gold-950);
+  --dark-secondary: var(--color-gold-900);
+  --dark-teritory: var(--color-gold-800);
+
+  --dark-navbar-bg: var(--color-gold-nav-950);
+
+  --app-loader-bg: var(--color-gold-loader-100);
+
+  --light: var(--color-gold-50);
+  --light-secondary: var(--color-gold-100);
+  --light-teritory: var(--color-gold-200);
+
+  --light-navbar-bg: var(--color-gold-nav-50);
+
+  --dark-primary-baground-color: var(--dark);
+  --light-primary-baground-color: var(--light);
+
+  --dark-secondary-baground-color: var(--dark-secondary);
+  --light-secondary-baground-color: var(--light-secondary);
+
+  --dark-teritory-baground-color: var(--dark-teritory);
+  --light-teritory-baground-color: var(--light-teritory);
+
+  --dark-page-content-color: #2D2318;
+  --light-page-content-color: #EDE4CE;
+
+  --dark-auth-menu-button-color: var(--light);
+  --light-auth-menu-button-color: var(--dark);
+
+  --dark-auth-menu-button-text-color: var(--dark);
+  --light-auth-menu-button-text-color: var(--light);
+
+  --dark-auth-menu-button-text-color-secondary: var(--light-teritory);
+  --light-auth-menu-button-text-color-secondary: var(--dark-teritory);
+
+  --dark-primary-text-color: var(--color-gold-text-light);
+  --light-primary-text-color: var(--color-brown-900);
+
+  --dark-secondary-text-color: var(--color-gold-text-medium);
+  --light-secondary-text-color: var(--color-brown-700);
+
+  --dark-primary-button-color: var(--color-gold-600);
+  --light-primary-button-color: var(--color-antique-gold);
+
+  --dark-teritory-button-color: var(--dark-teritory);
+  --light-teritory-button-color: var(--light-teritory);
+
+  --dark-secondary-button-color: var(--color-gold-700);
+  --light-secondary-button-color: var(--color-gold-300);
+
+  --dark-active-btn-color: var(--color-antique-gold-bright);
+  --light-active-btn-color: var(--color-antique-gold-dark);
+
+  --dark-primary-button-hover-color: rgba(229, 201, 85, 0.15);
+  --light-primary-button-hover-color: rgba(201, 176, 55, 0.2);
+
+  --dark-primary-button-click-color: rgba(229, 201, 85, 0.25);
+  --light-primary-button-click-color: rgba(201, 176, 55, 0.35);
+
+  --bg-nav-primary: var(--light-navbar-bg);
+
+  --bg-primary: var(--light-primary-baground-color);
+  --bg-secondary: var(--light-secondary);
+  --bg-teritory: var(--light-teritory);
+  --bg-page-content: var(--light-page-content-color);
+
+  --text-primary: var(--light-primary-text-color);
+
+  --button-primary: var(--light-primary-button-color);
+  --button-primary-text: var(--light-primary-text-color);
+
+  --menu-button-primary: var(--light-auth-menu-button-color);
+  --menu-button-text-primary: var(--light-auth-menu-button-text-color);
+  --menu-button-text-secondary: var(
+    --light-auth-menu-button-text-color-secondary
+  );
+
+  --button-active-bg-color: var(--light-primary-button-click-color);
+
+  --opposit-bg-primary: var(--light-teritory-button-color);
+  --opposit-text-primary: var(--dark-secondary-text-color);
+
+  /* ======================================== */
+  /* Luxury Jewellery Theme - Ivory & Royal Gold */
+  /* ======================================== */
+
+  /* Backgrounds */
+  --color-luxury-bg: #F9F7F4;            /* Page background - softer ivory (less yellow) */
+  --color-luxury-card: #FFFFFF;          /* Product cards - pure white */
+  --color-luxury-sidebar: #FFFFFF;       /* Sidebar - pure white */
+  --color-luxury-image-bg: #FAFAF8;      /* Image container - off-white */
+
+  /* Text */
+  --color-luxury-text-primary: #2B2B2B;     /* Headings - deep charcoal */
+  --color-luxury-text-secondary: #707070;   /* Brand/secondary - medium gray */
+  --color-luxury-text-body: #4A4A4A;        /* Body text - dark gray */
+  --color-luxury-text-light: #8B8B8B;       /* Light text - muted gray */
+
+  /* Matte Gold Accents */
+  --color-luxury-gold-primary: #C9A24D;     /* Primary matte gold */
+  --color-luxury-gold-secondary: #E8DCC8;   /* Muted gold - borders */
+  --color-luxury-gold-deep: #B8936D;        /* Deep gold - hover */
+  --color-luxury-gold-light: #F5F0E8;       /* Light gold - subtle accents */
+  --color-luxury-gold-muted: #D4C5A9;       /* Muted champagne */
+
+  /* CTA & Buttons */
+  --color-luxury-cta: #C9A24D;              /* Matte gold button */
+  --color-luxury-cta-hover: #B8936D;        /* Deep gold hover */
+  --color-luxury-cta-disabled: #D4D4D4;     /* Disabled state */
+
+  /* Discount Badges */
+  --color-luxury-badge-gold: #E8D7B8;       /* Soft champagne badge */
+  --color-luxury-badge-text: #6B5A42;       /* Dark gold text */
+
+  /* Status Badges */
+  --color-status-success-bg: #EDF5E8;
+  --color-status-success-text: #3D5A2C;
+  --color-status-warning-bg: #FFF8E8;
+  --color-status-warning-text: #9A6B2C;
+  --color-status-error-bg: #FCF0F0;
+  --color-status-error-text: #A64444;
+
+  /* Borders & Shadows */
+  --color-luxury-border-light: #F0EDE8;
+  --color-luxury-border-gold: #E8DCC8;
+  --shadow-luxury-sm: 0 2px 6px rgba(43, 43, 43, 0.04);
+  --shadow-luxury-md: 0 4px 12px rgba(43, 43, 43, 0.06);
+  --shadow-luxury-lg: 0 6px 20px rgba(43, 43, 43, 0.08);
+  --shadow-luxury-hover: 0 8px 24px rgba(201, 162, 77, 0.15);
+
+  /* Typography */
+  --font-luxury-heading: 'Playfair Display', Georgia, serif;
+  --font-luxury-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Font Sizes */
+  --text-luxury-heading-xl: 2.5rem;      /* Our Products */
+  --text-luxury-product-title: 1rem;
+  --text-luxury-product-price: 1.25rem;
+  --text-luxury-body-sm: 0.813rem;
+  --text-luxury-body-xs: 0.75rem;
+
+  /* Letter Spacing */
+  --tracking-luxury-tight: -0.01em;
+  --tracking-luxury-normal: 0;
+  --tracking-luxury-wide: 0.02em;
+  --tracking-luxury-wider: 0.05em;
+  --tracking-luxury-widest: 0.08em;
+}
+
+[data-theme="dark"] {
+  --bg-nav-primary: var(--dark-navbar-bg);
+  --app-loader-bg: var(--color-gold-loader-800);
+
+  --bg-primary: var(--dark-primary-baground-color);
+  --bg-secondary: var(--dark-secondary);
+  --bg-teritory: var(--dark-teritory);
+  --bg-page-content: var(--dark-page-content-color);
+
+  --text-primary: var(--dark-primary-text-color);
+
+  --menu-button-primary: var(--dark-auth-menu-button-color);
+  --menu-button-text-primary: var(--dark-auth-menu-button-text-color);
+  --menu-button-text-secondary: var(
+    --dark-auth-menu-button-text-color-secondary
+  );
+
+  --button-primary: var(--dark-primary-button-color);
+  --button-primary-text: var(--dark-primary-text-color);
+  --button-active-bg-color: var(--dark-primary-button-click-color);
+
+  --opposit-bg-primary: var(--dark-teritory-button-color);
+  --opposit-text-primary: var(--light-primary-text-color);
+}
+
+.app-bg-primary {
+  background-color: var(--bg-primary);
+  transition: background-color 0.3s ease;
+}
+
+.app-bg-secondary {
+  background-color: var(--bg-secondary);
+  transition: background-color 0.3s ease;
+}
+
+.app-bg-teritory {
+  background-color: var(--bg-teritory);
+  transition: background-color 0.3s ease;
+}
+
+.app-text-primary {
+  color: var(--text-primary);
+  transition: color 0.3s ease;
+}
+
+.card {
+  background-color: var(--bg-teritory);
+  color: var(--text-primary);
+  border: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.min-h-screen {
+  min-height: 100dvh;
+  border: 1px solid red;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+.text,
+.icon {
+  color: var(--text-primary);
+}
+
+/* ======================================== */
+/* Luxury Jewellery Card Styles */
+/* ======================================== */
+
+.luxury-card {
+  background-color: var(--color-luxury-card);
+  border-radius: 10px;
+  box-shadow: var(--shadow-luxury-sm);
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border: 1px solid var(--color-luxury-border-light);
+  overflow: hidden;
+}
+
+.luxury-card:hover {
+  box-shadow: var(--shadow-luxury-hover);
+  transform: translateY(-4px);
+  border-color: var(--color-luxury-border-gold);
+}
+
+.luxury-card-image-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.luxury-card-image-container::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 25%;
+  background: linear-gradient(to top, rgba(255, 255, 255, 0.2), transparent);
+  pointer-events: none;
+}
